@@ -1,0 +1,12 @@
+{
+  "name": "news-aggregator",
+  "version": "1.0.0",
+  "description": "Автоматизированный сборщик RSS",
+  "main": "scripts/fetch-rss.js",
+  "scripts": {
+    "start": "node scripts/fetch-rss.js"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}
